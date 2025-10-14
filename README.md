@@ -5,6 +5,7 @@
 -  Fun fact: i Have a bot called "katia"
   she are dead because the 
   processadors (A and B) are broken
+  and i'm trying to re-create "TARS" from            interinstellar
 
 <!---
 Rap0sinhaFC/Rap0sinhaFC is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
