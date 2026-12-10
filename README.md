@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181b,50:9a3412,100:ea580c&height=180&section=header&text=Luíz%20Gustavo&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20•%20Maker%20•%20Lobinho%20Guará%20do%20Cerrado%20🦊&descAlignY=60&descSize=16" width="100%" />
 </div>
@@ -28,6 +27,7 @@ Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do **Tocantins**. Gosto de
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=black" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
@@ -39,9 +39,9 @@ Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do **Tocantins**. Gosto de
 
 | Projeto | O que faz | Tecnologias | Acesso |
 | :--- | :--- | :--- | :--- |
+| **✦ StarStatus Live** | Constelação social em tempo real onde recados de 24h viram estrelas conectadas com estética MSN 2007 e capinha de CD. | `Canvas` `JS` `Firebase` | [Abrir no Pages](https://rap0sinhafc.github.io/StarStatus/) • [Código](https://github.com/Rap0sinhaFC/StarStatus) |
 | **🔧 OBD-Pocket** | Decodificador universal de falhas automotivas (SAE J2012) com gerador de relatório técnico e checklist de bancada. | `HTML` `CSS` `JavaScript` | [Abrir no Pages](https://rap0sinhafc.github.io/OBDpocket/) • [Código](https://github.com/Rap0sinhaFC/OBDpocket) |
 | **💿 MusicClock** | Mostrador de relógio e mídia minimalista para Windows com modo noturno adaptativo, caixinha de CD animada e visualizador reativo. | `HTML` `CSS` `JavaScript` | [Ver Repositório](https://github.com/Rap0sinhaFC/MusicClock) |
-| **🌐 Meu Primeiro Site** | Laboratório inicial de estruturação web, estilização e publicação estática. | `HTML` `CSS` | [Ver Repositório](https://github.com/Rap0sinhaFC/meu-primeiro-site) |
 
 ---
 
