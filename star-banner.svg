@@ -1,0 +1,65 @@
+<svg width="100%" height="210" viewBox="0 0 900 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090c16" />
+      <stop offset="55%" stop-color="#1c120c" />
+      <stop offset="100%" stop-color="#9a3412" />
+    </linearGradient>
+    <linearGradient id="trail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="70%" stop-color="#fde68a" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="1" />
+    </linearGradient>
+    <style>
+      .twinkle { animation: blink 3.2s infinite ease-in-out; }
+      .twinkle-slow { animation: blink 4.8s infinite ease-in-out 1.2s; }
+      .shoot1 { animation: fall 4.5s infinite linear; }
+      .shoot2 { animation: fall 6.2s infinite linear 2.1s; }
+      .shoot3 { animation: fall 5.4s infinite linear 3.7s; }
+      @keyframes blink {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.95; }
+      }
+      @keyframes fall {
+        0% { transform: translate(-120px, -60px) rotate(24deg); opacity: 0; }
+        12% { opacity: 1; }
+        45% { transform: translate(620px, 260px) rotate(24deg); opacity: 0; }
+        100% { transform: translate(620px, 260px) rotate(24deg); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect width="900" height="210" rx="14" fill="url(#bgGrad)" />
+
+  
+  <circle cx="95" cy="38" r="1.5" fill="#fde68a" class="twinkle" />
+  <circle cx="180" cy="145" r="1.2" fill="#ffffff" class="twinkle-slow" />
+  <circle cx="270" cy="52" r="1.8" fill="#fed7aa" class="twinkle" />
+  <circle cx="340" cy="168" r="1.3" fill="#bae6fd" class="twinkle-slow" />
+  <circle cx="540" cy="40" r="1.6" fill="#ffffff" class="twinkle" />
+  <circle cx="645" cy="155" r="1.4" fill="#fde68a" class="twinkle-slow" />
+  <circle cx="740" cy="48" r="1.7" fill="#ffffff" class="twinkle" />
+  <circle cx="820" cy="130" r="1.3" fill="#fed7aa" class="twinkle-slow" />
+
+  
+  <g class="shoot1">
+    <rect x="0" y="30" width="95" height="2" rx="1" fill="url(#trail)" />
+    <circle cx="95" cy="31" r="2.2" fill="#ffffff" />
+  </g>
+  <g class="shoot2">
+    <rect x="180" y="10" width="110" height="2" rx="1" fill="url(#trail)" />
+    <circle cx="290" cy="11" r="2.2" fill="#fde68a" />
+  </g>
+  <g class="shoot3">
+    <rect x="420" y="15" width="85" height="1.8" rx="1" fill="url(#trail)" />
+    <circle cx="505" cy="15.9" r="2" fill="#ffffff" />
+  </g>
+
+  
+  <text x="450" y="98" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Ubuntu, sans-serif" font-size="38" font-weight="700">
+    Luíz Gustavo
+  </text>
+  <text x="450" y="132" text-anchor="middle" fill="#fed7aa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="500">
+    Desenvolvedor • Maker • Lobinho Guará 🦊
+  </text>
+</svg>
