@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./stars-banner.svg" alt="Luíz Gustavo - Lobinho Guará do Cerrado" width="100%" />
+  <img src="./stars-banner.svg" alt="Luíz Gustavo - Lobinho Guará " width="100%" />
 
   <br /><br />
 
@@ -24,11 +24,11 @@
 
 ### 🦊 Sobre mim
 
-Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do Tocantins. Gosto de tirar ideias do papel unindo software, hardware e design — construindo desde aplicações web, desktop e Android até projetos físicos com microcontroladores, automação e diagnóstico automotivo[cite: 5].
+Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do Tocantins. Gosto de tirar ideias do papel unindo software, hardware e design — construindo desde aplicações web, desktop e Android até projetos físicos com microcontroladores, automação e diagnóstico automotivo.
 
-* 💻 **Desenvolvimento:** Aplicações web interativas, ferramentas utilitárias e apps nativos para Android[cite: 5].
-* ⚡ **Hardware & Bancada:** Prototipagem com Arduino/IoT, eletrônica aplicada e diagnósticos OBD-II[cite: 5].
-* 🎨 **Design & Estética:** Interfaces minimalistas, *Material You*, *Frutiger Aero* e nostalgia digital dos anos 2000[cite: 5].
+* 💻 **Desenvolvimento:** Aplicações web interativas, ferramentas utilitárias e apps nativos para Android.
+* ⚡ **Hardware & Bancada:** Prototipagem com Arduino/IoT, eletrônica aplicada e diagnósticos OBD-II.
+* 🎨 **Design & Estética:** Interfaces minimalistas, *Material You*, *Frutiger Aero* e nostalgia digital dos anos 2000.
 
 ---
 
@@ -53,8 +53,9 @@ Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do Tocantins. Gosto de tir
 | Projeto | O que faz | Tecnologias | Acesso |
 | :--- | :--- | :--- | :--- |
 | **✦ StarStatus • Archive Furrus TO** | Mapa estelar interativo em tempo real onde memórias da comunidade furry do Tocantins orbitam cidades, traçam rotas em loop (`∞`), conectam álbuns do Google Fotos e permitem reações e comentários ao vivo. | `Canvas` `JS` `Firebase` | [Abrir no Pages](https://rap0sinhafc.github.io/StarStatus/) • [Código](https://github.com/Rap0sinhaFC/StarStatus) |
-| **🔧 OBD-Pocket** | Decodificador universal de falhas automotivas (SAE J2012) com gerador de relatório técnico e checklist de bancada[cite: 6]. | `HTML` `CSS` `JavaScript` | [Abrir no Pages](https://rap0sinhafc.github.io/OBDpocket/) • [Código](https://github.com/Rap0sinhaFC/OBDpocket) |
-| **💿 MusicClock** | Mostrador de relógio e mídia minimalista para Windows com modo noturno adaptativo, caixinha de CD animada e visualizador reativo[cite: 6]. | `HTML` `CSS` `JavaScript` | [Ver Repositório](https://github.com/Rap0sinhaFC/MusicClock) |
+| **💿 JewelCase 3D** | Estúdio interativo Y2K para montar capinhas de CD em 3D com disco holográfico girando, tracklist customizável e exportação de moldes reais (`12×12 cm`) prontos para imprimir. | `CSS 3D` `Canvas` `JS` | [Abrir no Pages](https://rap0sinhafc.github.io/JewelCase3D/) • [Código](https://github.com/Rap0sinhaFC/JewelCase3D) |
+| **🔧 OBD-Pocket** | Decodificador universal de falhas automotivas (SAE J2012) com gerador de relatório técnico e checklist de bancada. | `HTML` `CSS` `JavaScript` | [Abrir no Pages](https://rap0sinhafc.github.io/OBDpocket/) • [Código](https://github.com/Rap0sinhaFC/OBDpocket) |
+| **💿 MusicClock** | Mostrador de relógio e mídia minimalista para Windows com modo noturno adaptativo, caixinha de CD animada e visualizador reativo. | `HTML` `CSS` `JavaScript` | [Ver Repositório](https://github.com/Rap0sinhaFC/MusicClock) |
 
 ---
 
