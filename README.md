@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./stars-banner.svg" alt="Luíz Gustavo - Lobinho Guará " width="100%" />
+  <img src="./stars-banner.svg" alt="Luíz Gustavo - Lobinho Guará do Cerrado" width="100%" />
 
   <br /><br />
 
@@ -52,6 +52,7 @@ Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do Tocantins. Gosto de tir
 
 | Projeto | O que faz | Tecnologias | Acesso |
 | :--- | :--- | :--- | :--- |
+| **🌱 Sentinela da Lavoura** *(🏆 1º Lugar JICE 2026)* | Sistema inteligente de monitoramento ambiental e cuidado agrícola assistido por IoT e drones, integrando sensores de campo e telemetria para o manejo sustentável. | `Arduino` `IoT` `Python` `Web` | [Ver Repositório](https://github.com/Rap0sinhaFC/sentinela-da-lavoura) |
 | **✦ StarStatus • Archive Furrus TO** | Mapa estelar interativo em tempo real onde memórias da comunidade furry do Tocantins orbitam cidades, traçam rotas em loop (`∞`), conectam álbuns do Google Fotos e permitem reações e comentários ao vivo. | `Canvas` `JS` `Firebase` | [Abrir no Pages](https://rap0sinhafc.github.io/StarStatus/) • [Código](https://github.com/Rap0sinhaFC/StarStatus) |
 | **💿 JewelCase 3D** | Estúdio interativo Y2K para montar capinhas de CD em 3D com disco holográfico girando, tracklist customizável e exportação de moldes reais (`12×12 cm`) prontos para imprimir. | `CSS 3D` `Canvas` `JS` | [Abrir no Pages](https://rap0sinhafc.github.io/JewelCase3D/) • [Código](https://github.com/Rap0sinhaFC/JewelCase3D) |
 | **🔧 OBD-Pocket** | Decodificador universal de falhas automotivas (SAE J2012) com gerador de relatório técnico e checklist de bancada. | `HTML` `CSS` `JavaScript` | [Abrir no Pages](https://rap0sinhafc.github.io/OBDpocket/) • [Código](https://github.com/Rap0sinhaFC/OBDpocket) |
