@@ -24,7 +24,7 @@
 
 ### 🦊 Sobre mim
 
-Olá! Sou o **Luíz Gustavo** (ou **Guará**), direto do Tocantins. Gosto de tirar ideias do papel unindo software, hardware e design — construindo desde aplicações web, desktop e Android até projetos físicos com microcontroladores, automação e diagnóstico automotivo.
+Olá! Sou o **Luíz Gustavo Dantas Holanda** (ou **Guará**), direto do Tocantins. Gosto de tirar ideias do papel unindo software, hardware e design — construindo desde aplicações web, desktop e Android até projetos físicos com microcontroladores, automação e diagnóstico automotivo.
 
 * 💻 **Desenvolvimento:** Aplicações web interativas, ferramentas utilitárias e apps nativos para Android.
 * ⚡ **Hardware & Bancada:** Prototipagem com Arduino/IoT, eletrônica aplicada e diagnósticos OBD-II.
